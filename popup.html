@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Selection QR Code</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>QR Code</h1>
+        <p id="textSummary" class="summary"></p>
+      </header>
+
+      <section class="qr-panel" aria-label="Generated QR code">
+        <canvas id="qrCanvas" width="320" height="320"></canvas>
+        <p id="errorMessage" class="error" hidden></p>
+      </section>
+
+      <label class="field">
+        <span>Selected text</span>
+        <textarea id="selectedText" readonly></textarea>
+      </label>
+
+      <div class="actions">
+        <button id="copyButton" type="button">Copy image</button>
+        <button id="saveButton" type="button">Save PNG</button>
+      </div>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="qr.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
